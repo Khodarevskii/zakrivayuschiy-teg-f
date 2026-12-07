@@ -1,1 +1,26 @@
-https://github.com/Khodarevskii/zakrivayuschiy-teg-f.git
+# Закрывающий тег
+
+Адаптивный лендинг-рефлексия о пути в обучении: карточки спринтов, анимированные «лайки» и переключение тем оформления.
+
+**Демо:** [khodarevskii.github.io/zakrivayuschiy-teg-f](https://khodarevskii.github.io/zakrivayuschiy-teg-f/)
+
+## Возможности
+
+- Три темы: тёмная, светлая и автоматическая (по настройкам системы)
+- CSS-анимации, в том числе анимация сердца при лайке
+- Адаптивная вёрстка под мобильные и десктоп
+- Поддержка `prefers-color-scheme`
+
+## Стек
+
+- HTML, CSS (custom properties, анимации)
+- JavaScript (переключение тем, лайки)
+- БЭМ-структура стилей: variables / globals / themes / animations
+
+## Запуск
+
+Статический сайт — достаточно открыть `index.html` или поднять любой статический сервер:
+
+```bash
+npx serve .
+```
